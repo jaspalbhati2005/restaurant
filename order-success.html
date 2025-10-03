@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Order Confirmation - GourmetEats">
+    <title>Order Confirmed - GourmetEats</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <style>
+        .success-container {
+            max-width: 800px;
+            margin: 3rem auto;
+            padding: 0 1rem;
+            text-align: center;
+        }
+
+        .success-icon {
+            width: 100px;
+            height: 100px;
+            background: var(--success-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2rem;
+            animation: scaleIn 0.5s ease;
+        }
+
+        .success-icon svg {
+            width: 60px;
+            height: 60px;
+            color: white;
+        }
+
+        @keyframes scaleIn {
+            0% {
+                transform: scale(0);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        .success-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--text-color);
+            margin-bottom: 1rem;
+        }
+
+        .success-message {
+            font-size: 1.125rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+
+        .order-details {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: var(--shadow-md);
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+
+        .order-id {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .detail-row:last-child {
+            border-bottom: none;
+        }
+
+        .detail-label {
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        .detail-value {
+            color: var(--text-color);
+            font-weight: 600;
+        }
+
+        .order-items-section {
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 2px solid var(--border-color);
+        }
+
+        .order-items-section h3 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            color: var(--text-color);
+        }
+
+        .order-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .order-item:last-child {
+            border-bottom: none;
+        }
+
+        .item-info {
+            flex: 1;
+        }
+
+        .item-name {
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .item-meta {
+            font-size: 0.875rem;
+            color: var(--text-light);
+        }
+
+        .item-price {
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .order-summary {
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 2px solid var(--border-color);
+        }
+
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.75rem;
+        }
+
+        .summary-row.total {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-color);
+            padding-top: 0.75rem;
+            border-top: 2px solid var(--border-color);
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: var(--primary-color);
+            color: var(--white);
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn-secondary {
+            background: var(--white);
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        .btn-secondary:hover {
+            background: var(--bg-color);
+        }
+
+        .print-btn {
+            background: var(--secondary-color);
+            color: var(--white);
+            border: none;
+        }
+
+        .print-btn:hover {
+            background: var(--text-color);
+        }
+
+        @media print {
+            .action-buttons,
+            header,
+            footer {
+                display: none;
+            }
+
+            .order-details {
+                box-shadow: none;
+                border: 1px solid var(--border-color);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .action-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-content">
+                    <div class="logo">
+                        <h1>🍽️ GourmetEats</h1>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="success-container">
+        <div class="success-icon">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+        </div>
+
+        <h1 class="success-title">Order Placed Successfully!</h1>
+        <p class="success-message">Thank you for your order. We'll deliver it to your doorstep soon.</p>
+
+        <div class="order-details" id="orderDetails">
+            <div class="order-id" id="orderId">Order #ORD123456789</div>
+
+            <div class="detail-row">
+                <span class="detail-label">Customer Name:</span>
+                <span class="detail-value" id="customerName">-</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Email:</span>
+                <span class="detail-value" id="customerEmail">-</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Phone:</span>
+                <span class="detail-value" id="customerPhone">-</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Delivery Address:</span>
+                <span class="detail-value" id="deliveryAddress">-</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Payment Method:</span>
+                <span class="detail-value" id="paymentMethod">-</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Estimated Delivery:</span>
+                <span class="detail-value" id="estimatedDelivery">-</span>
+            </div>
+
+            <div class="order-items-section">
+                <h3>Order Items</h3>
+                <div id="orderItemsList">
+                    <!-- Order items will be inserted here -->
+                </div>
+
+                <div class="order-summary">
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="orderSubtotal">₹0</span>
+                    </div>
+                    <div class="summary-row" id="orderDiscountRow" style="display: none;">
+                        <span>Discount:</span>
+                        <span id="orderDiscount" style="color: var(--success-color);">-₹0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax (5%):</span>
+                        <span id="orderTax">₹0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Delivery:</span>
+                        <span id="orderDelivery">₹49</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total Paid:</span>
+                        <span id="orderTotal">₹0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <button onclick="window.print()" class="btn print-btn">🖨️ Print Receipt</button>
+            <a href="index.html" class="btn btn-primary">Continue Shopping</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>GourmetEats</h3>
+                    <p>Delicious food delivered to your doorstep</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📞 +91 98765 43210</p>
+                    <p>📧 info@gourmeteats.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 GourmetEats. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Load order details
+        function loadOrderDetails() {
+            const orderData = localStorage.getItem('currentOrder');
+            
+            if (!orderData) {
+                window.location.href = 'index.html';
+                return;
+            }
+
+            const order = JSON.parse(orderData);
+
+            // Display order details
+            document.getElementById('orderId').textContent = `Order #${order.orderId}`;
+            document.getElementById('customerName').textContent = `${order.customer.firstName} ${order.customer.lastName}`;
+            document.getElementById('customerEmail').textContent = order.customer.email;
+            document.getElementById('customerPhone').textContent = order.customer.phone;
+            document.getElementById('deliveryAddress').textContent = `${order.delivery.address}, ${order.delivery.city} - ${order.delivery.pincode}`;
+            
+            // Format payment method
+            const paymentMethods = {
+                'card': 'Credit/Debit Card',
+                'upi': 'UPI',
+                'cod': 'Cash on Delivery'
+            };
+            document.getElementById('paymentMethod').textContent = paymentMethods[order.payment.method] || order.payment.method;
+
+            // Format estimated delivery time
+            const deliveryTime = new Date(order.estimatedDelivery);
+            const timeString = deliveryTime.toLocaleTimeString('en-US', { 
+                hour: '2-digit', 
+                minute: '2-digit',
+                hour12: true 
+            });
+            document.getElementById('estimatedDelivery').textContent = timeString;
+
+            // Display order items
+            const orderItemsList = document.getElementById('orderItemsList');
+            orderItemsList.innerHTML = order.items.map(item => `
+                <div class="order-item">
+                    <div class="item-info">
+                        <div class="item-name">${item.name}</div>
+                        <div class="item-meta">
+                            Qty: ${item.quantity} ${item.size !== 'Regular' ? `• Size: ${item.size}` : ''}
+                            ${item.extras.length > 0 ? `• Extras: ${item.extras.map(e => e.name).join(', ')}` : ''}
+                        </div>
+                    </div>
+                    <div class="item-price">₹${(item.price * item.quantity).toFixed(2)}</div>
+                </div>
+            `).join('');
+
+            // Display order summary
+            document.getElementById('orderSubtotal').textContent = `₹${order.summary.subtotal.toFixed(2)}`;
+            document.getElementById('orderTax').textContent = `₹${order.summary.tax.toFixed(2)}`;
+            document.getElementById('orderDelivery').textContent = order.summary.delivery === 0 ? 'Free' : `₹${order.summary.delivery.toFixed(2)}`;
+            document.getElementById('orderTotal').textContent = `₹${order.summary.total.toFixed(2)}`;
+
+            if (order.summary.discount > 0) {
+                document.getElementById('orderDiscountRow').style.display = 'flex';
+                document.getElementById('orderDiscount').textContent = `-₹${order.summary.discount.toFixed(2)}`;
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', loadOrderDetails);
+    </script>
+</body>
+</html>

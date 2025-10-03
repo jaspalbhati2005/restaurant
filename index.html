@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GourmetEats - Delicious restaurant menu with online ordering">
+    <title>GourmetEats - Restaurant Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Toast Notification -->
+    <div id="toast" class="toast" role="alert" aria-live="polite"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-content">
+                    <!-- Logo -->
+                    <div class="logo">
+                        <h1>🍽️ GourmetEats</h1>
+                    </div>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                        <span class="hamburger"></span>
+                    </button>
+
+                    <!-- Navigation Links -->
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="index.html" class="active">Menu</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+
+                    <!-- Cart Button -->
+                    <button class="cart-btn" id="cartBtn" aria-label="View cart">
+                        <svg class="cart-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                        </svg>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Search and Filter Bar -->
+        <div class="search-filter-bar">
+            <div class="container">
+                <!-- Search Box -->
+                <div class="search-box">
+                    <svg class="search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                    </svg>
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="Search for dishes, ingredients, tags..." 
+                        aria-label="Search menu items"
+                    >
+                </div>
+
+                <!-- Category Filters -->
+                <div class="category-filters" role="tablist">
+                    <button class="category-btn active" data-category="All" role="tab" aria-selected="true">All</button>
+                    <button class="category-btn" data-category="Starters" role="tab" aria-selected="false">Starters</button>
+                    <button class="category-btn" data-category="Mains" role="tab" aria-selected="false">Mains</button>
+                    <button class="category-btn" data-category="Desserts" role="tab" aria-selected="false">Desserts</button>
+                    <button class="category-btn" data-category="Drinks" role="tab" aria-selected="false">Drinks</button>
+                </div>
+
+                <!-- Additional Filters -->
+                <div class="additional-filters">
+                    <!-- Veg Filter -->
+                    <label class="filter-checkbox">
+                        <input type="checkbox" id="vegFilter">
+                        <span>🌱 Vegetarian Only</span>
+                    </label>
+
+                    <!-- Sort Dropdown -->
+                    <select id="sortSelect" class="sort-select" aria-label="Sort menu items">
+                        <option value="default">Sort By</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="name">Name: A to Z</option>
+                        <option value="rating">Rating: High to Low</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Results Info -->
+            <div class="results-info">
+                <p id="resultsCount">Showing all items</p>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menuGrid" role="list">
+                <!-- Menu items will be dynamically inserted here -->
+            </div>
+
+            <!-- No Results Message -->
+            <div class="no-results" id="noResults" style="display: none;">
+                <svg class="no-results-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <h3>No items found</h3>
+                <p>Try adjusting your search or filters</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Item Detail Modal -->
+    <div class="modal" id="itemModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img id="modalImage" src="" alt="" class="modal-image">
+                    <div class="modal-badges">
+                        <span class="badge veg-badge" id="modalVegBadge">🌱</span>
+                        <span class="badge spicy-badge" id="modalSpicyBadge">🌶️</span>
+                        <span class="badge rating-badge" id="modalRating">⭐ 4.5</span>
+                    </div>
+                </div>
+
+                <div class="modal-details">
+                    <h2 id="modalTitle" class="modal-title">Item Name</h2>
+                    <p id="modalDescription" class="modal-description">Description</p>
+                    
+                    <div class="modal-ingredients">
+                        <h3>Ingredients:</h3>
+                        <p id="modalIngredients">Ingredients list</p>
+                    </div>
+
+                    <!-- Size Selection -->
+                    <div class="size-selection" id="sizeSelection">
+                        <h3>Select Size:</h3>
+                        <div class="size-options" id="sizeOptions">
+                            <!-- Size buttons will be inserted here -->
+                        </div>
+                    </div>
+
+                    <!-- Extras Selection -->
+                    <div class="extras-selection" id="extrasSelection">
+                        <h3>Add Extras:</h3>
+                        <div class="extras-options" id="extrasOptions">
+                            <!-- Extra checkboxes will be inserted here -->
+                        </div>
+                    </div>
+
+                    <!-- Quantity Selection -->
+                    <div class="quantity-selection">
+                        <h3>Quantity:</h3>
+                        <div class="quantity-controls">
+                            <button class="qty-btn" id="decreaseQty" aria-label="Decrease quantity">-</button>
+                            <input type="number" id="quantity" value="1" min="1" max="10" readonly aria-label="Quantity">
+                            <button class="qty-btn" id="increaseQty" aria-label="Increase quantity">+</button>
+                        </div>
+                    </div>
+
+                    <!-- Price and Add to Cart -->
+                    <div class="modal-footer">
+                        <div class="modal-price">
+                            <span class="price-label">Total Price:</span>
+                            <span class="price-value" id="modalPrice">₹0</span>
+                        </div>
+                        <button class="add-to-cart-btn" id="addToCartBtn">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-overlay" id="cartOverlay"></div>
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h2>Shopping Cart</h2>
+                <button class="cart-close-btn" id="cartCloseBtn" aria-label="Close cart">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="cart-body" id="cartBody">
+                <!-- Cart items will be inserted here -->
+            </div>
+
+            <div class="cart-footer">
+                <!-- Coupon Section -->
+                <div class="coupon-section">
+                    <input 
+                        type="text" 
+                        id="couponInput" 
+                        placeholder="Enter coupon code" 
+                        aria-label="Coupon code"
+                    >
+                    <button id="applyCouponBtn" class="apply-coupon-btn">Apply</button>
+                </div>
+
+                <!-- Cart Summary -->
+                <div class="cart-summary">
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="cartSubtotal">₹0</span>
+                    </div>
+                    <div class="summary-row discount-row" id="discountRow" style="display: none;">
+                        <span>Discount (WELCOME10):</span>
+                        <span id="cartDiscount">-₹0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax (5%):</span>
+                        <span id="cartTax">₹0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Delivery:</span>
+                        <span id="cartDelivery">₹49</span>
+                    </div>
+                    <div class="summary-row total-row">
+                        <span>Total:</span>
+                        <span id="cartTotal">₹0</span>
+                    </div>
+                </div>
+
+                <button class="checkout-btn" id="checkoutBtn">
+                    Proceed to Checkout
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>GourmetEats</h3>
+                    <p>Delicious food delivered to your doorstep</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📞 +91 98765 43210</p>
+                    <p>📧 info@gourmeteats.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Hours</h4>
+                    <p>Mon-Fri: 10 AM - 11 PM</p>
+                    <p>Sat-Sun: 9 AM - 12 AM</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 GourmetEats. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

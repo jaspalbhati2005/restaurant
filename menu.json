@@ -1,0 +1,996 @@
+[
+  {
+    "id": 1,
+    "name": "Margherita Pizza",
+    "category": "Mains",
+    "description": "Classic pizza with fresh tomatoes, mozzarella, basil, and Italian herbs.",
+    "ingredients": "Tomato sauce, Mozzarella cheese, Fresh basil, Olive oil",
+    "price": 249,
+    "sizes": {"Small": 199, "Medium": 249, "Large": 349},
+    "tags": ["vegetarian", "popular"],
+    "rating": 4.5,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Cheese", "price": 40},
+      {"name": "Olives", "price": 20},
+      {"name": "Mushrooms", "price": 30}
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Paneer Tikka",
+    "category": "Starters",
+    "description": "Smoky paneer cubes marinated in special spices and grilled to perfection.",
+    "ingredients": "Paneer, Yogurt, Spices, Bell peppers, Onions",
+    "price": 169,
+    "sizes": {"Regular": 169},
+    "tags": ["vegetarian", "gluten-free", "popular"],
+    "rating": 4.4,
+    "spicy": true,
+    "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Mint Chutney", "price": 0},
+      {"name": "Extra Paneer", "price": 50}
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Classic Burger",
+    "category": "Mains",
+    "description": "Juicy beef patty with lettuce, tomato, pickles, and our secret sauce.",
+    "ingredients": "Beef patty, Lettuce, Tomato, Pickles, Special sauce, Sesame bun",
+    "price": 199,
+    "sizes": {"Single": 199, "Double": 299},
+    "tags": ["non-vegetarian", "popular"],
+    "rating": 4.3,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Bacon", "price": 50},
+      {"name": "Cheese", "price": 30},
+      {"name": "Extra Patty", "price": 80}
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Chocolate Brownie",
+    "category": "Desserts",
+    "description": "Warm chocolate brownie with vanilla ice cream and chocolate sauce.",
+    "ingredients": "Dark chocolate, Butter, Eggs, Sugar, Vanilla ice cream",
+    "price": 129,
+    "sizes": {"Regular": 129},
+    "tags": ["vegetarian", "popular"],
+    "rating": 4.7,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Ice Cream", "price": 40},
+      {"name": "Whipped Cream", "price": 20}
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Virgin Mojito",
+    "category": "Drinks",
+    "description": "Refreshing mint and lime mocktail with soda and ice.",
+    "ingredients": "Fresh mint, Lime, Sugar, Soda water, Ice",
+    "price": 99,
+    "sizes": {"Regular": 99, "Large": 149},
+    "tags": ["vegetarian", "refreshing"],
+    "rating": 4.6,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=400&h=300&fit=crop&q=80",
+    "extras": []
+  },
+  {
+    "id": 6,
+    "name": "Chicken Wings",
+    "category": "Starters",
+    "description": "Crispy fried chicken wings tossed in spicy buffalo sauce.",
+    "ingredients": "Chicken wings, Buffalo sauce, Celery, Blue cheese dip",
+    "price": 249,
+    "sizes": {"6 Pieces": 249, "12 Pieces": 449},
+    "tags": ["non-vegetarian", "spicy"],
+    "rating": 4.5,
+    "spicy": true,
+    "image": "https://images.unsplash.com/photo-1608039755401-742074f0548d?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Sauce", "price": 20},
+      {"name": "Ranch Dip", "price": 30}
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Caesar Salad",
+    "category": "Starters",
+    "description": "Fresh romaine lettuce with Caesar dressing, croutons, and parmesan.",
+    "ingredients": "Romaine lettuce, Caesar dressing, Croutons, Parmesan cheese",
+    "price": 179,
+    "sizes": {"Regular": 179},
+    "tags": ["vegetarian"],
+    "rating": 4.2,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1546793665-c74683f339c1?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Grilled Chicken", "price": 80},
+      {"name": "Extra Parmesan", "price": 30}
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Pepperoni Pizza",
+    "category": "Mains",
+    "description": "Classic pizza loaded with pepperoni slices and mozzarella cheese.",
+    "ingredients": "Tomato sauce, Mozzarella, Pepperoni, Italian herbs",
+    "price": 299,
+    "sizes": {"Small": 249, "Medium": 299, "Large": 399},
+    "tags": ["non-vegetarian", "popular"],
+    "rating": 4.6,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Cheese", "price": 40},
+      {"name": "Jalapenos", "price": 20},
+      {"name": "Extra Pepperoni", "price": 60}
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Pasta Alfredo",
+    "category": "Mains",
+    "description": "Creamy fettuccine pasta with garlic, parmesan, and herbs.",
+    "ingredients": "Fettuccine, Cream, Parmesan, Garlic, Butter",
+    "price": 229,
+    "sizes": {"Regular": 229, "Large": 299},
+    "tags": ["vegetarian"],
+    "rating": 4.4,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Grilled Chicken", "price": 80},
+      {"name": "Extra Cheese", "price": 40}
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Tiramisu",
+    "category": "Desserts",
+    "description": "Classic Italian dessert with coffee-soaked ladyfingers and mascarpone.",
+    "ingredients": "Ladyfingers, Espresso, Mascarpone, Cocoa powder",
+    "price": 149,
+    "sizes": {"Regular": 149},
+    "tags": ["vegetarian"],
+    "rating": 4.8,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400&h=300&fit=crop&q=80",
+    "extras": []
+  },
+  {
+    "id": 11,
+    "name": "Mango Smoothie",
+    "category": "Drinks",
+    "description": "Fresh mango blended with yogurt and honey.",
+    "ingredients": "Fresh mango, Yogurt, Honey, Ice",
+    "price": 119,
+    "sizes": {"Regular": 119, "Large": 169},
+    "tags": ["vegetarian", "healthy"],
+    "rating": 4.5,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1505252585461-04db1eb84625?w=400&h=300&fit=crop&q=80",
+    "extras": []
+  },
+  {
+    "id": 12,
+    "name": "Fish and Chips",
+    "category": "Mains",
+    "description": "Crispy battered fish with golden fries and tartar sauce.",
+    "ingredients": "White fish, Batter, Potatoes, Tartar sauce",
+    "price": 329,
+    "sizes": {"Regular": 329},
+    "tags": ["non-vegetarian"],
+    "rating": 4.3,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1579208575657-c595a05383b7?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Tartar Sauce", "price": 20},
+      {"name": "Coleslaw", "price": 40}
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Spring Rolls",
+    "category": "Starters",
+    "description": "Crispy vegetable spring rolls served with sweet chili sauce.",
+    "ingredients": "Cabbage, Carrots, Noodles, Spring roll wrapper",
+    "price": 129,
+    "sizes": {"4 Pieces": 129, "8 Pieces": 229},
+    "tags": ["vegetarian"],
+    "rating": 4.1,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Sweet Chili Sauce", "price": 0}
+    ]
+  },
+  {
+    "id": 14,
+    "name": "BBQ Chicken Pizza",
+    "category": "Mains",
+    "description": "Pizza topped with BBQ chicken, onions, and cilantro.",
+    "ingredients": "BBQ sauce, Chicken, Mozzarella, Red onions, Cilantro",
+    "price": 319,
+    "sizes": {"Small": 269, "Medium": 319, "Large": 419},
+    "tags": ["non-vegetarian", "popular"],
+    "rating": 4.7,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Cheese", "price": 40},
+      {"name": "Extra Chicken", "price": 70}
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Cheesecake",
+    "category": "Desserts",
+    "description": "New York style cheesecake with berry compote.",
+    "ingredients": "Cream cheese, Graham cracker crust, Berry compote",
+    "price": 139,
+    "sizes": {"Regular": 139},
+    "tags": ["vegetarian"],
+    "rating": 4.6,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1533134486753-c833f0ed4866?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Berry Sauce", "price": 30}
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Iced Coffee",
+    "category": "Drinks",
+    "description": "Chilled coffee with milk and ice cubes.",
+    "ingredients": "Coffee, Milk, Sugar, Ice",
+    "price": 89,
+    "sizes": {"Regular": 89, "Large": 129},
+    "tags": ["vegetarian"],
+    "rating": 4.3,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Shot", "price": 30},
+      {"name": "Vanilla Syrup", "price": 20}
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Grilled Chicken Sandwich",
+    "category": "Mains",
+    "description": "Grilled chicken breast with lettuce, tomato, and mayo on toasted bread.",
+    "ingredients": "Chicken breast, Lettuce, Tomato, Mayo, Whole wheat bread",
+    "price": 189,
+    "sizes": {"Regular": 189},
+    "tags": ["non-vegetarian", "healthy"],
+    "rating": 4.4,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Cheese", "price": 30},
+      {"name": "Bacon", "price": 50}
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Nachos Supreme",
+    "category": "Starters",
+    "description": "Tortilla chips loaded with cheese, salsa, jalapenos, and sour cream.",
+    "ingredients": "Tortilla chips, Cheese sauce, Salsa, Jalapenos, Sour cream",
+    "price": 199,
+    "sizes": {"Regular": 199, "Large": 299},
+    "tags": ["vegetarian", "spicy"],
+    "rating": 4.5,
+    "spicy": true,
+    "image": "https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Guacamole", "price": 50},
+      {"name": "Extra Cheese", "price": 40}
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Biryani",
+    "category": "Mains",
+    "description": "Aromatic basmati rice cooked with spices and vegetables or chicken.",
+    "ingredients": "Basmati rice, Spices, Vegetables/Chicken, Yogurt",
+    "price": 249,
+    "sizes": {"Veg": 249, "Chicken": 299},
+    "tags": ["spicy", "popular"],
+    "rating": 4.8,
+    "spicy": true,
+    "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Raita", "price": 30},
+      {"name": "Extra Gravy", "price": 40}
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Ice Cream Sundae",
+    "category": "Desserts",
+    "description": "Three scoops of ice cream with chocolate sauce, nuts, and cherry.",
+    "ingredients": "Vanilla, Chocolate, Strawberry ice cream, Toppings",
+    "price": 119,
+    "sizes": {"Regular": 119},
+    "tags": ["vegetarian"],
+    "rating": 4.5,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Scoop", "price": 40},
+      {"name": "Brownie Base", "price": 50}
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Fresh Lime Soda",
+    "category": "Drinks",
+    "description": "Refreshing lime juice with soda and a hint of salt or sugar.",
+    "ingredients": "Fresh lime, Soda, Salt/Sugar, Ice",
+    "price": 79,
+    "sizes": {"Regular": 79},
+    "tags": ["vegetarian", "refreshing"],
+    "rating": 4.2,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1523677011781-c91d1bbe2f9d?w=400&h=300&fit=crop&q=80",
+    "extras": []
+  },
+  {
+    "id": 22,
+    "name": "Veggie Burger",
+    "category": "Mains",
+    "description": "Delicious vegetable patty with lettuce, tomato, and special sauce.",
+    "ingredients": "Veggie patty, Lettuce, Tomato, Onion, Special sauce",
+    "price": 169,
+    "sizes": {"Single": 169, "Double": 249},
+    "tags": ["vegetarian", "healthy"],
+    "rating": 4.2,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1520072959219-c595dc870360?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Cheese", "price": 30},
+      {"name": "Avocado", "price": 50}
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Garlic Bread",
+    "category": "Starters",
+    "description": "Toasted bread with garlic butter and herbs.",
+    "ingredients": "Bread, Garlic, Butter, Parsley",
+    "price": 99,
+    "sizes": {"4 Pieces": 99, "8 Pieces": 169},
+    "tags": ["vegetarian"],
+    "rating": 4.3,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1573140401552-388e29d6e4d9?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Cheese Topping", "price": 40}
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Chocolate Milkshake",
+    "category": "Drinks",
+    "description": "Thick and creamy chocolate milkshake topped with whipped cream.",
+    "ingredients": "Chocolate ice cream, Milk, Chocolate syrup, Whipped cream",
+    "price": 129,
+    "sizes": {"Regular": 129, "Large": 179},
+    "tags": ["vegetarian"],
+    "rating": 4.6,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Chocolate", "price": 20},
+      {"name": "Brownie Pieces", "price": 40}
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Tacos",
+    "category": "Mains",
+    "description": "Three soft tacos with your choice of filling, salsa, and toppings.",
+    "ingredients": "Soft tortillas, Filling, Salsa, Lettuce, Cheese",
+    "price": 219,
+    "sizes": {"Veg": 219, "Chicken": 269, "Beef": 289},
+    "tags": ["spicy"],
+    "rating": 4.5,
+    "spicy": true,
+    "image": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Guacamole", "price": 50},
+      {"name": "Sour Cream", "price": 30}
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Crispy Onion Rings",
+    "category": "Starters",
+    "description": "Golden fried onion rings with a crispy coating, served with ranch dip.",
+    "ingredients": "Onions, Batter, Breadcrumbs, Ranch dip",
+    "price": 119,
+    "sizes": {"Regular": 119, "Large": 179},
+    "tags": ["vegetarian"],
+    "rating": 4.3,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1639024471283-03518883512d?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "BBQ Sauce", "price": 20},
+      {"name": "Cheese Dip", "price": 30}
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Chicken Tikka",
+    "category": "Starters",
+    "description": "Tender chicken pieces marinated in yogurt and spices, grilled to perfection.",
+    "ingredients": "Chicken, Yogurt, Tandoori spices, Lemon",
+    "price": 199,
+    "sizes": {"Regular": 199},
+    "tags": ["non-vegetarian", "gluten-free", "popular"],
+    "rating": 4.6,
+    "spicy": true,
+    "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Mint Chutney", "price": 0},
+      {"name": "Extra Chicken", "price": 60}
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Mozzarella Sticks",
+    "category": "Starters",
+    "description": "Crispy fried mozzarella cheese sticks with marinara sauce.",
+    "ingredients": "Mozzarella cheese, Breadcrumbs, Marinara sauce",
+    "price": 149,
+    "sizes": {"6 Pieces": 149, "12 Pieces": 249},
+    "tags": ["vegetarian"],
+    "rating": 4.5,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1531749668029-2db88e4276c7?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Marinara", "price": 20}
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Veg Samosa",
+    "category": "Starters",
+    "description": "Crispy pastry filled with spiced potatoes and peas, served with chutney.",
+    "ingredients": "Potatoes, Peas, Spices, Pastry",
+    "price": 79,
+    "sizes": {"2 Pieces": 79, "4 Pieces": 139},
+    "tags": ["vegetarian", "popular"],
+    "rating": 4.4,
+    "spicy": true,
+    "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Tamarind Chutney", "price": 0},
+      {"name": "Mint Chutney", "price": 0}
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Bruschetta",
+    "category": "Starters",
+    "description": "Toasted bread topped with fresh tomatoes, basil, garlic, and olive oil.",
+    "ingredients": "Bread, Tomatoes, Basil, Garlic, Olive oil",
+    "price": 139,
+    "sizes": {"Regular": 139},
+    "tags": ["vegetarian"],
+    "rating": 4.2,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Cheese", "price": 30}
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Fish Fingers",
+    "category": "Starters",
+    "description": "Crispy fried fish fingers with tartar sauce.",
+    "ingredients": "Fish fillet, Breadcrumbs, Tartar sauce",
+    "price": 189,
+    "sizes": {"6 Pieces": 189, "12 Pieces": 329},
+    "tags": ["non-vegetarian"],
+    "rating": 4.3,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Tartar Sauce", "price": 20},
+      {"name": "Lemon Wedges", "price": 0}
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Corn Cheese Balls",
+    "category": "Starters",
+    "description": "Crispy fried balls filled with sweet corn and cheese.",
+    "ingredients": "Sweet corn, Cheese, Breadcrumbs, Spices",
+    "price": 129,
+    "sizes": {"Regular": 129},
+    "tags": ["vegetarian"],
+    "rating": 4.4,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1625937286074-9ca519d5d9df?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Schezwan Sauce", "price": 20}
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Prawn Tempura",
+    "category": "Starters",
+    "description": "Lightly battered and fried prawns with sweet chili dip.",
+    "ingredients": "Prawns, Tempura batter, Sweet chili sauce",
+    "price": 249,
+    "sizes": {"Regular": 249},
+    "tags": ["non-vegetarian"],
+    "rating": 4.7,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1633504581786-316c8002b1b9?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Soy Sauce", "price": 0},
+      {"name": "Wasabi", "price": 20}
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Gulab Jamun",
+    "category": "Desserts",
+    "description": "Soft milk-solid dumplings soaked in rose-flavored sugar syrup.",
+    "ingredients": "Milk solids, Sugar syrup, Rose water, Cardamom",
+    "price": 99,
+    "sizes": {"2 Pieces": 99, "4 Pieces": 169},
+    "tags": ["vegetarian", "popular"],
+    "rating": 4.8,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Vanilla Ice Cream", "price": 40}
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Chocolate Lava Cake",
+    "category": "Desserts",
+    "description": "Warm chocolate cake with a gooey molten center, served with ice cream.",
+    "ingredients": "Dark chocolate, Butter, Eggs, Flour, Vanilla ice cream",
+    "price": 149,
+    "sizes": {"Regular": 149},
+    "tags": ["vegetarian", "popular"],
+    "rating": 4.9,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Ice Cream", "price": 40},
+      {"name": "Chocolate Sauce", "price": 20}
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Rasmalai",
+    "category": "Desserts",
+    "description": "Soft cottage cheese patties soaked in sweetened, thickened milk with cardamom.",
+    "ingredients": "Cottage cheese, Milk, Sugar, Cardamom, Saffron",
+    "price": 119,
+    "sizes": {"2 Pieces": 119, "4 Pieces": 199},
+    "tags": ["vegetarian"],
+    "rating": 4.7,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400&h=300&fit=crop&q=80",
+    "extras": []
+  },
+  {
+    "id": 37,
+    "name": "Apple Pie",
+    "category": "Desserts",
+    "description": "Classic apple pie with cinnamon and a flaky crust, served warm.",
+    "ingredients": "Apples, Cinnamon, Pastry, Sugar",
+    "price": 139,
+    "sizes": {"Regular": 139},
+    "tags": ["vegetarian"],
+    "rating": 4.5,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1535920527002-b35e96722eb9?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Vanilla Ice Cream", "price": 40},
+      {"name": "Whipped Cream", "price": 20}
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Panna Cotta",
+    "category": "Desserts",
+    "description": "Italian dessert made with sweetened cream and gelatin, topped with berry sauce.",
+    "ingredients": "Cream, Gelatin, Vanilla, Berry compote",
+    "price": 129,
+    "sizes": {"Regular": 129},
+    "tags": ["vegetarian"],
+    "rating": 4.6,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Berry Sauce", "price": 30}
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Strawberry Milkshake",
+    "category": "Drinks",
+    "description": "Thick and creamy strawberry milkshake topped with whipped cream.",
+    "ingredients": "Strawberry ice cream, Milk, Fresh strawberries, Whipped cream",
+    "price": 129,
+    "sizes": {"Regular": 129, "Large": 179},
+    "tags": ["vegetarian"],
+    "rating": 4.6,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1577805947697-89e18249d767?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Strawberries", "price": 30},
+      {"name": "Chocolate Chips", "price": 20}
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Masala Chai",
+    "category": "Drinks",
+    "description": "Traditional Indian spiced tea with aromatic herbs and spices.",
+    "ingredients": "Tea, Milk, Cardamom, Ginger, Cloves",
+    "price": 49,
+    "sizes": {"Regular": 49, "Large": 69},
+    "tags": ["vegetarian", "popular"],
+    "rating": 4.7,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1597318112964-37fef72f8f71?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Strong", "price": 0}
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Fresh Orange Juice",
+    "category": "Drinks",
+    "description": "Freshly squeezed orange juice, no added sugar.",
+    "ingredients": "Fresh oranges",
+    "price": 89,
+    "sizes": {"Regular": 89, "Large": 129},
+    "tags": ["vegetarian", "healthy", "refreshing"],
+    "rating": 4.5,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400&h=300&fit=crop&q=80",
+    "extras": []
+  },
+  {
+    "id": 42,
+    "name": "Cold Coffee",
+    "category": "Drinks",
+    "description": "Chilled coffee blended with ice cream and topped with whipped cream.",
+    "ingredients": "Coffee, Milk, Ice cream, Whipped cream",
+    "price": 119,
+    "sizes": {"Regular": 119, "Large": 159},
+    "tags": ["vegetarian"],
+    "rating": 4.6,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Shot", "price": 30},
+      {"name": "Chocolate Syrup", "price": 20}
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Watermelon Juice",
+    "category": "Drinks",
+    "description": "Fresh and refreshing watermelon juice with a hint of mint.",
+    "ingredients": "Fresh watermelon, Mint, Lemon",
+    "price": 79,
+    "sizes": {"Regular": 79, "Large": 119},
+    "tags": ["vegetarian", "healthy", "refreshing"],
+    "rating": 4.4,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1546548970-71785318a17b?w=400&h=300&fit=crop&q=80",
+    "extras": []
+  },
+  {
+    "id": 44,
+    "name": "Hot Chocolate",
+    "category": "Drinks",
+    "description": "Rich and creamy hot chocolate topped with marshmallows.",
+    "ingredients": "Dark chocolate, Milk, Marshmallows, Whipped cream",
+    "price": 99,
+    "sizes": {"Regular": 99, "Large": 139},
+    "tags": ["vegetarian"],
+    "rating": 4.7,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1517578239113-b03992dcdd25?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Marshmallows", "price": 20},
+      {"name": "Whipped Cream", "price": 20}
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Vanilla Milkshake",
+    "category": "Drinks",
+    "description": "Classic vanilla milkshake with a smooth and creamy texture.",
+    "ingredients": "Vanilla ice cream, Milk, Vanilla extract",
+    "price": 119,
+    "sizes": {"Regular": 119, "Large": 169},
+    "tags": ["vegetarian"],
+    "rating": 4.5,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Chocolate Chips", "price": 20},
+      {"name": "Caramel Sauce", "price": 20}
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Butter Chicken",
+    "category": "Mains",
+    "description": "Tender chicken in rich, creamy tomato-based curry with aromatic spices.",
+    "ingredients": "Chicken, Tomatoes, Butter, Cream, Spices",
+    "price": 299,
+    "sizes": {"Regular": 299, "Large": 399},
+    "tags": ["non-vegetarian", "popular", "spicy"],
+    "rating": 4.9,
+    "spicy": true,
+    "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Naan Bread", "price": 40},
+      {"name": "Extra Gravy", "price": 50}
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Sushi Platter",
+    "category": "Mains",
+    "description": "Assorted sushi rolls with fresh fish, vegetables, and wasabi.",
+    "ingredients": "Sushi rice, Nori, Fresh fish, Vegetables, Wasabi",
+    "price": 449,
+    "sizes": {"8 Pieces": 449, "16 Pieces": 799},
+    "tags": ["non-vegetarian", "healthy"],
+    "rating": 4.7,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Soy Sauce", "price": 0},
+      {"name": "Pickled Ginger", "price": 0},
+      {"name": "Extra Wasabi", "price": 20}
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Lamb Kebab",
+    "category": "Starters",
+    "description": "Succulent lamb pieces marinated in Middle Eastern spices and grilled.",
+    "ingredients": "Lamb, Yogurt, Spices, Herbs, Lemon",
+    "price": 279,
+    "sizes": {"Regular": 279},
+    "tags": ["non-vegetarian", "gluten-free"],
+    "rating": 4.6,
+    "spicy": true,
+    "image": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Hummus", "price": 40},
+      {"name": "Pita Bread", "price": 30}
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Falafel Wrap",
+    "category": "Mains",
+    "description": "Crispy falafel balls wrapped in pita with fresh veggies and tahini sauce.",
+    "ingredients": "Chickpeas, Pita bread, Lettuce, Tomato, Tahini",
+    "price": 179,
+    "sizes": {"Regular": 179},
+    "tags": ["vegetarian", "healthy"],
+    "rating": 4.4,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Falafel", "price": 40},
+      {"name": "Hummus", "price": 30}
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Lobster Thermidor",
+    "category": "Mains",
+    "description": "Luxurious lobster in creamy brandy sauce, baked with cheese.",
+    "ingredients": "Lobster, Cream, Brandy, Cheese, Herbs",
+    "price": 899,
+    "sizes": {"Regular": 899},
+    "tags": ["non-vegetarian"],
+    "rating": 4.9,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1625943553852-781c6dd46faa?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Garlic Bread", "price": 50},
+      {"name": "Side Salad", "price": 60}
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Mushroom Risotto",
+    "category": "Mains",
+    "description": "Creamy Italian rice cooked with mushrooms, parmesan, and white wine.",
+    "ingredients": "Arborio rice, Mushrooms, Parmesan, White wine, Butter",
+    "price": 259,
+    "sizes": {"Regular": 259, "Large": 349},
+    "tags": ["vegetarian"],
+    "rating": 4.5,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1476124369491-c4ca3e7e0b0e?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Truffle Oil", "price": 80},
+      {"name": "Extra Parmesan", "price": 40}
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Pad Thai",
+    "category": "Mains",
+    "description": "Classic Thai stir-fried noodles with shrimp, peanuts, and tamarind sauce.",
+    "ingredients": "Rice noodles, Shrimp, Peanuts, Tamarind, Bean sprouts",
+    "price": 269,
+    "sizes": {"Veg": 229, "Shrimp": 269, "Chicken": 249},
+    "tags": ["spicy", "popular"],
+    "rating": 4.7,
+    "spicy": true,
+    "image": "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Peanuts", "price": 20},
+      {"name": "Lime Wedges", "price": 0}
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Beef Steak",
+    "category": "Mains",
+    "description": "Premium beef steak grilled to perfection, served with mashed potatoes.",
+    "ingredients": "Beef steak, Mashed potatoes, Vegetables, Gravy",
+    "price": 599,
+    "sizes": {"200g": 599, "300g": 799},
+    "tags": ["non-vegetarian", "popular"],
+    "rating": 4.8,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1600891964092-4316c288032e?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Pepper Sauce", "price": 50},
+      {"name": "Mushroom Sauce", "price": 50},
+      {"name": "Extra Vegetables", "price": 60}
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Quinoa Salad Bowl",
+    "category": "Starters",
+    "description": "Healthy quinoa bowl with fresh vegetables, avocado, and lemon dressing.",
+    "ingredients": "Quinoa, Avocado, Cherry tomatoes, Cucumber, Lemon dressing",
+    "price": 199,
+    "sizes": {"Regular": 199, "Large": 279},
+    "tags": ["vegetarian", "healthy", "gluten-free"],
+    "rating": 4.4,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1505576399279-565b52d4ac71?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Grilled Chicken", "price": 80},
+      {"name": "Feta Cheese", "price": 50}
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Ramen Bowl",
+    "category": "Mains",
+    "description": "Japanese noodle soup with rich broth, egg, and vegetables.",
+    "ingredients": "Ramen noodles, Broth, Egg, Vegetables, Seaweed",
+    "price": 249,
+    "sizes": {"Veg": 249, "Chicken": 289, "Pork": 299},
+    "tags": ["popular"],
+    "rating": 4.7,
+    "spicy": true,
+    "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Egg", "price": 30},
+      {"name": "Extra Noodles", "price": 40}
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Pulled Pork Sandwich",
+    "category": "Mains",
+    "description": "Slow-cooked pulled pork with BBQ sauce in a soft bun.",
+    "ingredients": "Pork, BBQ sauce, Coleslaw, Brioche bun",
+    "price": 239,
+    "sizes": {"Regular": 239},
+    "tags": ["non-vegetarian"],
+    "rating": 4.6,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1619740455993-9e4e0b5e3e7c?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Cheese", "price": 30},
+      {"name": "Extra Coleslaw", "price": 40}
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Calamari Rings",
+    "category": "Starters",
+    "description": "Crispy fried squid rings with lemon aioli dip.",
+    "ingredients": "Squid, Batter, Lemon aioli, Lemon wedges",
+    "price": 229,
+    "sizes": {"Regular": 229, "Large": 349},
+    "tags": ["non-vegetarian"],
+    "rating": 4.5,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Aioli", "price": 30},
+      {"name": "Marinara Sauce", "price": 20}
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Pesto Pasta",
+    "category": "Mains",
+    "description": "Pasta tossed in fresh basil pesto with pine nuts and parmesan.",
+    "ingredients": "Pasta, Basil pesto, Pine nuts, Parmesan, Olive oil",
+    "price": 219,
+    "sizes": {"Regular": 219, "Large": 289},
+    "tags": ["vegetarian"],
+    "rating": 4.4,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Grilled Chicken", "price": 80},
+      {"name": "Sun-dried Tomatoes", "price": 40}
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Banoffee Pie",
+    "category": "Desserts",
+    "description": "Delicious pie with banana, toffee, and whipped cream.",
+    "ingredients": "Bananas, Toffee, Cream, Biscuit base",
+    "price": 139,
+    "sizes": {"Regular": 139},
+    "tags": ["vegetarian"],
+    "rating": 4.7,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1587314168485-3236d6710814?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Extra Cream", "price": 20}
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Green Tea",
+    "category": "Drinks",
+    "description": "Refreshing and healthy green tea with antioxidants.",
+    "ingredients": "Green tea leaves, Hot water",
+    "price": 59,
+    "sizes": {"Regular": 59, "Large": 79},
+    "tags": ["vegetarian", "healthy"],
+    "rating": 4.3,
+    "spicy": false,
+    "image": "https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?w=400&h=300&fit=crop&q=80",
+    "extras": [
+      {"name": "Honey", "price": 10},
+      {"name": "Lemon", "price": 10}
+    ]
+  }
+]
